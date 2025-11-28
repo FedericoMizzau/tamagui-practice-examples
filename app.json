@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Tamagui Practice Examples",
+    "slug": "tamagui-practice-examples",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tamaguipracticeexamples"
+    },
+    "android": {
+      "package": "com.tamaguipracticeexamples"
+    },
+    "plugins": [
+      "react-native-reanimated/plugin"
+    ]
+  }
+}
